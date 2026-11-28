@@ -53,10 +53,8 @@
 
 ---
 
-### 🕹️ Contribution Arcade
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthnpatil007-boop/parthnpatil007-boop/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parthnpatil007-boop/parthnpatil007-boop/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/parthnpatil007-boop/parthnpatil007-boop/output/pacman-contribution-graph.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthnpatil007-boop/parthnpatil007-boop/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parthnpatil007-boop/parthnpatil007-boop/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/parthnpatil007-boop/parthnpatil007-boop/output/github-contribution-grid-snake.svg" />
 </picture>
